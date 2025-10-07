@@ -1,0 +1,576 @@
+//1. Escribe un comentario en una linea
+
+// hola :D
+
+//2. Escribe un comentario en varias lineas
+
+//hola
+// ..
+// uu//
+
+//3. Declara variables con valores asociados a todos los tipos de datos y imprimelos en la consola
+let ejercicio3="ejercicio 3: "
+console.log('%c' + ejercicio3, 'color: blue;');
+let enunciado3="Declara variables con valores asociados a todos los tipos de datos y imprimelos en la consola";
+console.log('%c' + enunciado3, 'color: blue');
+
+let name1="tipo 1: name";
+console.log(name1);
+let name2="mateo";
+console.log(name2);
+
+let name3="";
+console.log(name3);
+
+let name4="tipo 2: age";
+console.log(name4);
+let age="18";
+console.log(age);
+
+console.log(name3);
+
+let name5="tipo 3: pi";
+console.log(name5);
+let pi="3.1416";
+console.log(pi);
+
+console.log(name3);
+
+let name6="tipo 4: ishuman";
+console.log(name6);
+let ishuman=true;
+console.log(ishuman);
+
+console.log(name3);
+
+let name7="tipo 5: nothing";
+console.log(name7);
+let nothing=null;
+console.log(nothing);
+
+console.log(name3);
+
+let name8="tipo 6: undef"
+console.log(name8);
+let undef;
+console.log(undef);
+
+console.log(name3);
+
+//4.Modifica los valores de las variables por otros valores y vuelve a imprimirlos en la consola.
+
+let ejercicio4="ejercicio 4:";
+console.log('%c' + ejercicio4, 'color: blue;');
+let enunciado4="Modifica los valores de las variables por otros valores y vuelve a imprimirlos en la consola";
+console.log('%c' + enunciado4, 'color: blue');
+
+name1="tipo 1: name";
+console.log(name1);
+name2="pepe";
+console.log(name2);
+
+console.log(name3);
+
+name4="tipo 2: age";
+console.log(name4);
+let age2="21";
+console.log(age2);
+
+console.log(name3);
+
+name5="tipo 3: pi";
+console.log(name5);
+let pi2="3.1416";
+console.log(pi2);
+
+console.log(name3);
+
+name6="tipo 4: ishuman";
+console.log(name6);
+let ishuman2=true;
+console.log(ishuman2);
+
+console.log(name3);
+
+name7="tipo 5: nothing";
+console.log(name7);
+let nothing2=null;
+console.log(nothing2);
+
+console.log(name3);
+
+name8="tipo 6: undef"
+console.log(name8);
+let undef2;
+console.log(undef2);
+
+console.log(name3);
+
+//5. Declara constantes con valores asociados a todos los tipos de datos y imprimelos en la consola.
+
+let ejercicio5="ejercicio 5:";
+console.log('%c' + ejercicio5, 'color: blue;');
+let enunciado5="Declara constantes con valores asociados a todos los tipos de datos y imprimelos en la consola";
+console.log('%c' + enunciado5, 'color: blue');
+
+console.log(name3);
+
+name = "tipo 1";
+console.log(name);
+const name9 = "Manuel";
+console.log(name9);
+
+console.log(name3);
+
+name= "tipo 2";
+console.log(name);
+const age3 = "69";
+console.log(age3);
+
+console.log(name3);
+
+name = "tipo 3";
+console.log(name);
+const pi3 = "3.1416";
+console.log(pi3);
+
+console.log(name3);
+
+name = "tipo 4";
+console.log(name);
+const ishuman3 = false;
+console.log(ishuman3);
+
+console.log(name3);
+
+name = "tipo 5";
+console.log(name);
+const nothing3 = null;
+console.log(nothing3);
+
+console.log(name3);
+
+name = "tipo 6";
+console.log(name);
+
+//6. Crea una variable para cada operador aritmetico y muestra su resultado en la consola.
+
+let ejercicio6="ejercicio 6:";
+console.log('%c' + ejercicio6, 'color: blue;');
+let enunciado6="Crea una variable para cada operador aritmetico y muestra su resultado en la consola";
+console.log('%c' + enunciado6, 'color: blue');
+
+console.log(name3);
+
+name = "tipo2";
+console.log(name);
+let number4 = "30";
+console.log(number4);
+
+console.log(name3);
+
+name = "tipo 3";
+console.log(name);
+let pi4 = "3.1416";
+console.log(pi4);
+
+//7. Crea una variable para cada operador de asignacion y muestra su resultado en la consola.
+
+let ejercicio7="ejercicio 7:";
+console.log('%c' + ejercicio7, 'color: blue;');
+let enunciado7="Crea una variable para cada operador de asignacion y muestra su resultado en la consola";
+console.log('%c' + enunciado7, 'color: blue');
+
+console.log(name3);
+
+name = "suma";
+console.log(name);
+let numerosuma = 10;
+console.log(numerosuma + " + 5 =");
+numerosuma += 5;
+console.log("resultado: " + numerosuma);
+
+console.log(name3);
+
+name = "resta";
+console.log(name);
+let numeroresta = 10;
+console.log(numeroresta + " - 5 =");
+numeroresta -= 5;
+console.log("resultado: " + numeroresta);
+
+console.log(name3);
+
+name = "multiplicacion";
+console.log(name);
+let numeromultiplicacion = 10;
+console.log(numeromultiplicacion + " x 5 =");
+numeromultiplicacion *= 5;
+console.log("resultado: " + numeromultiplicacion);
+
+//8. Crea una variable para cada operador de comparacion y muestra su resultado en la consola.
+
+let ejercicio8 = "ejercicio 8:";
+console.log('%c' + ejercicio8, 'color: blue;');
+let enunciado8 = "Crea una variable para cada operador de comparación y muestra su resultado en la consola";
+console.log('%c' + enunciado8, 'color: blue');
+
+let numA = 5;
+let numB = 10;
+let strA = "5";
+
+let compIgualdad = (numA == strA);
+let compIgualdadEstricta = (numA === strA);
+let compDesigualdad = (numA != numB);
+let compDesigualdadEstricta = (numA !== strA);
+let compMayorQue = (numB > numA);
+let compMenorQue = (numA < numB);
+let compMayorOIgual = (numB >= 10);
+let compMenorOIgual = (numA <= 5);
+
+console.log("5 == '5':", compIgualdad);
+console.log("5 === '5':", compIgualdadEstricta);
+console.log("5 != 10:", compDesigualdad);
+console.log("5 !== '5':", compDesigualdadEstricta);
+console.log("10 > 5:", compMayorQue);
+console.log("5 < 10:", compMenorQue);
+console.log("10 >= 10:", compMayorOIgual);
+console.log("5 <= 5:", compMenorOIgual);
+
+//9. Crea una variable pcon un operador lógico y muestra su resultado en la consola.(AND y OR)
+
+let ejercicio9 = "ejercicio 9:";
+console.log('%c' + ejercicio9, 'color: blue;');
+let enunciado9 = "Crea una variable con un operador lógico (AND y OR) y muestra su resultado";
+console.log('%c' + enunciado9, 'color: blue');
+
+let esMayorDeEdad = true;
+let tieneLicencia = false;
+
+let puedeConducir = esMayorDeEdad && tieneLicencia;
+console.log("AND (esMayorDeEdad && tieneLicencia):", puedeConducir);
+
+let puedeEntrarAlBar = esMayorDeEdad || tieneLicencia;
+console.log("OR (esMayorDeEdad || tieneLicencia):", puedeEntrarAlBar);
+
+//10. Crea una variable con un operador ternario y muestra su resultado en la consola.
+
+let ejercicio10 = "ejercicio 10:";
+console.log('%c' + ejercicio10, 'color: blue;');
+let enunciado10 = "Crea una variable con un operador ternario y muestra su resultado";
+console.log('%c' + enunciado10, 'color: blue');
+
+let edad = 25;
+let mensajeEdad = (edad >= 18) ? "Acceso Permitido" : "Acceso Denegado";
+console.log(`Edad: ${edad}. Resultado Ternario:`, mensajeEdad);
+
+//11. Concatena dos cadenas de texto y muestra el resultado en la consola.
+
+let ejercicio11 = "ejercicio 11:";
+console.log('%c' + ejercicio11, 'color: blue;');
+let enunciado11 = "Concatena dos cadenas de texto";
+console.log('%c' + enunciado11, 'color: blue');
+
+let parte1 = "Hola, ";
+let parte2 = "Mundo Programador!";
+let saludoCompleto = parte1 + parte2;
+console.log("Concatenación:", saludoCompledo);
+
+//12. Transforma una cadena de texto en mayúsculas y muestra el resultado en la consola.
+
+let ejercicio12 = "ejercicio 12:";
+console.log('%c' + ejercicio12, 'color: blue;');
+let enunciado12 = "Transforma una cadena de texto en mayúsculas";
+console.log('%c' + enunciado12, 'color: blue');
+
+let textoOriginal = "esta es una frase en minúsculas.";
+let textoMayusculas = textoOriginal.toUpperCase();
+console.log("En Mayúsculas:", textoMayusculas);
+
+//13. Muestra la longitud de una cadena de texto en la consola.
+
+let ejercicio13 = "ejercicio 13:";
+console.log('%c' + ejercicio13, 'color: blue;');
+let enunciado13 = "Muestra la longitud de una cadena de texto";
+console.log('%c' + enunciado13, 'color: blue');
+
+let cadena = "Programación JS";
+let longitud = cadena.length;
+console.log(`La longitud de "${cadena}" es:`, longitud);
+
+//14. Remplaza un el espacio de una cadena por un guión y muestra el resultado en la consola.
+
+let ejercicio14 = "ejercicio 14:";
+console.log('%c' + ejercicio14, 'color: blue;');
+let enunciado14 = "Reemplaza un espacio de una cadena por un guión";
+console.log('%c' + enunciado14, 'color: blue');
+
+let fraseConEspacios = "Cadena con espacios";
+let fraseConGuion = fraseConEspacios.replace(" ", "-");
+console.log("Con Guión (primera ocurrencia):", fraseConGuion);
+
+//15. Comprueba si un String contiene una palabra en concreto y muestra el resultado en la consola.
+
+let ejercicio15 = "ejercicio 15:";
+console.log('%c' + ejercicio15, 'color: blue;');
+let enunciado15 = "Comprueba si un String contiene una palabra en concreto";
+console.log('%c' + enunciado15, 'color: blue');
+
+let textoBusqueda = "El sol brilla en el cielo azul.";
+let palabraBuscada = "cielo";
+let contienePalabra = textoBusqueda.includes(palabraBuscada);
+console.log(`¿Contiene la palabra "${palabraBuscada}"?:`, contienePalabra);
+
+//17. Investiga algun metodo mas utilizado con String y muestra el resultado en la consola.
+
+let ejercicio17 = "ejercicio 17:";
+console.log('%c' + ejercicio17, 'color: blue;');
+let enunciado17 = "Método de String: slice (extraer subcadena)";
+console.log('%c' + enunciado17, 'color: blue');
+
+let textoCompleto = "JavaScript es genial";
+let subcadena = textoCompleto.slice(0, 10);
+console.log("Subcadena extraída (slice(0, 10)):", subcadena);
+
+//18. Imprime tu nombre si una varibale tiene su valor
+
+let ejercicio18 = "ejercicio 18:";
+console.log('%c' + ejercicio18, 'color: blue;');
+let enunciado18 = "Imprime tu nombre si una variable tiene su valor";
+console.log('%c' + enunciado18, 'color: blue');
+
+let miNombre = "Mateo";
+
+if (miNombre) {
+    console.log("El nombre es:", miNombre);
+} else {
+    console.log("La variable está vacía o sin definir.");
+}
+
+//19. Imprime acceso permitido si un variable nombre y su contraseña son correctos
+
+let ejercicio19 = "ejercicio 19:";
+console.log('%c' + ejercicio19, 'color: blue;');
+let enunciado19 = "Imprime acceso permitido si nombre y contraseña son correctos";
+console.log('%c' + enunciado19, 'color: blue');
+
+let usuario = "admin";
+let clave = "12345";
+const USUARIO_CORRECTO = "admin";
+const CLAVE_CORRECTA = "12345";
+
+if (usuario === USUARIO_CORRECTO && clave === CLAVE_CORRECTA) {
+    console.log("Acceso Permitido");
+} else {
+    console.log("Nombre de usuario o contraseña incorrectos");
+}
+
+//20. Imprime en que estacion del año estamos a partir de una variable que indique el mes (usando if/else if)
+
+let ejercicio20 = "ejercicio 20:";
+console.log('%c' + ejercicio20, 'color: blue;');
+let enunciado20 = "Estación del año (if/else if)";
+console.log('%c' + enunciado20, 'color: blue');
+
+let mes = 10;
+
+if (mes >= 3 && mes <= 5) {
+    console.log("Estamos en Primavera 🌷");
+} else if (mes >= 6 && mes <= 8) {
+    console.log("Estamos en Verano ☀️");
+} else if (mes >= 9 && mes <= 11) {
+    console.log("Estamos en Otoño 🍂");
+} else {
+    console.log("Estamos en Invierno ❄️");
+}
+
+//21. Usa switch rehaciendo el ejercicio 20
+
+let ejercicio21 = "ejercicio 21:";
+console.log('%c' + ejercicio21, 'color: blue;');
+let enunciado21 = "Estación del año (switch)";
+console.log('%c' + enunciado21, 'color: blue');
+
+let mesSwitch = 2;
+
+switch (mesSwitch) {
+    case 12:
+    case 1:
+    case 2:
+        console.log("Estamos en Invierno ❄️"); // Para el mes 2 (Febrero)
+        break;
+    case 3:
+    case 4:
+    case 5:
+        console.log("Estamos en Primavera 🌷");
+        break;
+    case 6:
+    case 7:
+    case 8:
+        console.log("Estamos en Verano ☀️");
+        break;
+    case 9:
+    case 10:
+    case 11:
+        console.log("Estamos en Otoño 🍂");
+        break;
+    default:
+        console.log("Mes no válido");
+}
+
+//22. Crea un listado que almacene cinco elementos.
+
+let ejercicio22 = "ejercicio 22:";
+console.log('%c' + ejercicio22, 'color: blue;');
+let enunciado22 = "Crea un listado (Array) con cinco elementos";
+console.log('%c' + enunciado22, 'color: blue');
+
+let frutas = ["Manzana", "Pera", "Uva", "Naranja", "Fresa"];
+console.log("Array inicial:", frutas);
+
+//23. A ese listado incluye uno al principio y uno al final.
+
+let ejercicio23 = "ejercicio 23:";
+console.log('%c' + ejercicio23, 'color: blue;');
+let enunciado23 = "Incluye un elemento al principio y uno al final";
+console.log('%c' + enunciado23, 'color: blue');
+
+frutas.push("Melón");
+frutas.unshift("Kiwi");
+
+console.log("Array modificado:", frutas);
+
+//24. Elimina el último elemento del listado. (Nota: Asumo que el ejercicio 24 es el de eliminar, y el 25 el de Set, ya que hay dos '24')
+
+let ejercicio24 = "ejercicio 24 (Eliminar final):";
+console.log('%c' + ejercicio24, 'color: blue;');
+let enunciado24_1 = "Elimina el último elemento del listado";
+console.log('%c' + enunciado24_1, 'color: blue');
+
+let elementoEliminado = frutas.pop();
+console.log("Elemento eliminado:", elementoEliminado);
+console.log("Array final (pop):", frutas);
+
+//25. Crea un Set que guarde cinco elementos. (Asumo que es el ejercicio 25)
+
+let ejercicio25 = "ejercicio 25 (Set):";
+console.log('%c' + ejercicio25, 'color: blue;');
+let enunciado25 = "Crea un Set que guarde cinco elementos";
+console.log('%c' + enunciado25, 'color: blue');
+
+let colores = new Set();
+colores.add("Rojo");
+colores.add("Verde");
+colores.add("Azul");
+colores.add("Amarillo");
+colores.add("Rojo");
+
+console.log("Set de Colores:", colores);
+console.log("Tamaño del Set:", colores.size);
+
+//26. Crea un mapa que como clave tenga un numero y como valor el mes.
+
+let ejercicio26 = "ejercicio 26 (Map):";
+console.log('%c' + ejercicio26, 'color: blue;');
+let enunciado26 = "Crea un Mapa (Map) con clave:número y valor:mes";
+console.log('%c' + enunciado26, 'color: blue');
+
+let mesesMap = new Map();
+mesesMap.set(1, "Enero");
+mesesMap.set(2, "Febrero");
+mesesMap.set(3, "Marzo");
+
+console.log("Mapa de Meses:", mesesMap);
+console.log("Mes 3:", mesesMap.get(3));
+
+//27. Crea un bucle que imprima numero del 1 al 10
+
+let ejercicio27 = "ejercicio 27 (Bucle for):";
+console.log('%c' + ejercicio27, 'color: blue;');
+let enunciado27 = "Imprime números del 1 al 10";
+console.log('%c' + enunciado27, 'color: blue');
+
+for (let i = 1; i <= 10; i++) {
+    console.log(i);
+}
+
+//28. Crea un bucle que cuente las vocales de una cadena de texto
+
+let ejercicio28 = "ejercicio 28 (Contar vocales):";
+console.log('%c' + ejercicio28, 'color: blue;');
+let enunciado28 = "Bucle que cuenta las vocales de una cadena";
+console.log('%c' + enunciado28, 'color: blue');
+
+let textoVocales = "Programacion en Javascript";
+let contadorVocales = 0;
+const vocales = "aeiouáéíóú";
+
+for (let i = 0; i < textoVocales.length; i++) {
+    let letra = textoVocales[i].toLowerCase();
+    if (vocales.includes(letra)) {
+        contadorVocales++;
+    }
+}
+console.log(`El texto "${textoVocales}" tiene ${contadorVocales} vocales.`);
+
+//29. Usa un bucle para invertir una cadena de texto
+
+let ejercicio29 = "ejercicio 29 (Invertir cadena):";
+console.log('%c' + ejercicio29, 'color: blue;');
+let enunciado29 = "Bucle para invertir una cadena de texto";
+console.log('%c' + enunciado29, 'color: blue');
+
+let cadenaOriginal = "Invertir";
+let cadenaInvertida = "";
+
+for (let i = cadenaOriginal.length - 1; i >= 0; i--) {
+    cadenaInvertida += cadenaOriginal[i];
+}
+console.log(`Original: ${cadenaOriginal} -> Invertida: ${cadenaInvertida}`);
+
+//30. Crea un funcion que reciba dos numeros y los sume
+
+let ejercicio30 = "ejercicio 30 (Función Suma):";
+console.log('%c' + ejercicio30, 'color: blue;');
+let enunciado30 = "Función que recibe dos números y los suma";
+console.log('%c' + enunciado30, 'color: blue');
+
+function sumar(a, b) {
+    return a + b;
+}
+
+let resultadoSuma = sumar(15, 7);
+console.log("Resultado de sumar 15 y 7:", resultadoSuma);
+
+//31. Crea una funcion que reciba un Array de Strings y devuelve un nuevo array solo con las letras mayusculas del Array original
+
+let ejercicio31 = "ejercicio 31 (Filtrar mayúsculas):";
+console.log('%c' + ejercicio31, 'color: blue;');
+let enunciado31 = "Función que filtra strings de un Array a mayúsculas";
+console.log('%c' + enunciado31, 'color: blue');
+
+function aMayusculas(arrStrings) {
+    return arrStrings.map(str => str.toUpperCase());
+}
+
+let palabras = ["hola", "mundo", "js", "programacion"];
+let palabrasMayus = aMayusculas(palabras);
+
+console.log("Original:", palabras);
+console.log("Mayúsculas:", palabrasMayus);
+
+//32. Crea una funcion que reciba un String y devuelva la candena al reves
+
+let ejercicio32 = "ejercicio 32 (Función Invertir):";
+console.log('%c' + ejercicio32, 'color: blue;');
+let enunciado32 = "Función que invierte una cadena de texto";
+console.log('%c' + enunciado32, 'color: blue');
+
+function invertirCadena(str) {
+    return str.split('').reverse().join('');
+}
+
+let palabraInvertir = "Desarrollo";
+let palabraInvertida = invertirCadena(palabraInvertir);
+
+console.log(`Original: ${palabraInvertir} -> Al revés: ${palabraInvertida}`);
